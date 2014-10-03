@@ -1,0 +1,1 @@
+[User-manual](https://github.com/andrealani/ShockFitting/blob/master/docs/Manuals/manual.pdf)
