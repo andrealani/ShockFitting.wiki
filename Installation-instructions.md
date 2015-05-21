@@ -1,14 +1,16 @@
 Before starting the configuration and compilation of SF you must install in your system:
 
- # `cmake` (version > 2.8)
+  * `cmake` (version > 2.8)
 
- ## `COOLFluiD` whose installation instructions are available online at
+  * the `COOLFluiD` platform, whose installation instructions are available online at
 
-   `https://github.com/andrealani/COOLFluiD/wiki/HOWTO`
+     `https://github.com/andrealani/COOLFluiD/wiki/HOWTO`
 
-Once the previous components are installed i your system, to get started, create a directory "build" inside your CouplingTools home, then move into it:
+Once the previous components are installed in your system, to get started, create a directory "build" inside your CouplingTools home, then move into it:
 
-`mkdir build ; cd build`
+`mkdir build`
+
+`cd build`
 
 You can configure by running the command 
 
