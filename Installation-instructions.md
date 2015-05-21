@@ -1,7 +1,8 @@
-Before starting the the configuration and compilation of SF you must install in your system:
+Before starting the configuration and compilation of SF you must install in your system:
 
- `cmake` (version > 2.8)
- `COOLFluiD` whose installation instructions are available online at
+ # `cmake` (version > 2.8)
+
+ ## `COOLFluiD` whose installation instructions are available online at
 
    `https://github.com/andrealani/COOLFluiD/wiki/HOWTO`
 
