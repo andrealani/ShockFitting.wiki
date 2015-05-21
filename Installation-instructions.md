@@ -4,7 +4,7 @@ Before starting the configuration and compilation of SF you must install in your
 
   * `COOLFluiD` platform, whose installation instructions are available online at:
 
-     `https://github.com/andrealani/COOLFluiD/wiki/HOWTO`
+     https://github.com/andrealani/COOLFluiD/wiki/HOWTO
 
 Once the previous components are installed in your system, to get started, create a directory "build" inside your CouplingTools home, then move into it:
 
