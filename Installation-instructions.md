@@ -19,10 +19,12 @@ You can configure by running the command
 where:
   
 `CXX`        : chosen C++ compiler
+
 `MPIDIR`     : directory of existing MPI installation
+
 `INSTALLDIR` : directory where CouplingTools libraries will be installed
 
-The libraries can now be compiled with 
+The libraries can now be compiled with:
 
 `make install`
 
