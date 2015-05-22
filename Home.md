@@ -4,7 +4,7 @@ ShockFitting is a modular shock-fitting algorithm that can be coupled to arbitra
 
 The code implements a Fortran software code of *Paciorri* and *Bonfiglioli* in an object-oriented environment.
 
-The overall description of the unstructured shock-fitting algorithm can be found in the [Documents] section.
+The overall description of the unstructured shock-fitting algorithm can be found in the [Documents](https://github.com/andrealani/ShockFitting/wiki/Documents) section.
 
 [Documents] (https://github.com/andrealani/ShockFitting/wiki/Documents)
 
