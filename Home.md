@@ -1,17 +1,15 @@
 Welcome to the ShockFitting wiki!
 
+ShockFitting is a modular shock-fitting algorithm that can be coupled to arbitrary unstructured CFD codes. It is composed of several libraries dynamically linked. Their setting is handled by the user through a configuration file.
+
+The code implements a Fortran software code of *Paciorri* and *Bonfiglioli* in an object-oriented environment.
+
+The overall description of the unstructured shock-fitting algorithm can be found in the [Documents] section.
+
+[Documents] (https://github.com/andrealani/ShockFitting/wiki/Documents)
+
 [Installation instructions] (https://github.com/andrealani/ShockFitting/wiki/Installation-instructions)
 
 [HOWTO define a testcase] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase)
-
-1. `SF` data files
-
- 1.1. [Mesh data files] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase/Mesh-data-files) 
-
- 1.2. [Shock data file] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase/Shock-data-file)
-
- 1.3. [Configuration file] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase/Configuration-file)
-
-2. `COOLFluiD` data files
 
 [Manuals](https://github.com/andrealani/ShockFitting/wiki/Manuals)
