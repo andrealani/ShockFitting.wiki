@@ -1,6 +1,3 @@
-HOWTO define a testcase
-=======================
-
 In order to set up a testcase with `SF`, you need the [mesh data files](#mesh) containing the informations about the grid points and the mesh connectivity, the [shock data file](#shock) including the informations about the discontinuities inside of the domain and the [configuration](#configuration) file.
 
 During its execution, `SF` calls the `COOLFluiD` platform. In order to allow that, you need to collect the `COOLFluiD` files, too.
