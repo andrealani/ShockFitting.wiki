@@ -1,6 +1,6 @@
 Each testcase requires the following files:
 
-* [HOWTO-define-a-testcase:Mesh data files] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase/Mesh-data-files) provide the informations on the grid points and the mesh connectivity in the `Triangle Mesh Generator` format.
+* [Mesh data files] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase/Mesh-data-files) provide the informations on the grid points and the mesh connectivity in the `Triangle Mesh Generator` format.
 
 * [Shock data file] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase/Shock-data-file) : contains the shock points coordinates and their upstream and downstream state.
 
