@@ -6,7 +6,7 @@ The code implements a Fortran software code of *Paciorri* and *Bonfiglioli* in a
 
 The overall description of the unstructured shock-fitting algorithm can be found in the [Documents] section.
 
-[Documents] (https://github.com/andrealani/ShockFitting/wiki/Documents)
+[Papers] (https://github.com/andrealani/ShockFitting/wiki/Papers)
 
 [Installation instructions] (https://github.com/andrealani/ShockFitting/wiki/Installation-instructions)
 
