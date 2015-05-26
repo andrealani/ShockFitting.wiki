@@ -8,10 +8,13 @@ In order to set up a testcase with `Shock Fitting`, you need:
   * [na00.1.edge] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) 
   * [na00.1.neigh] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) 
 
+  HOWTO create the mesh data files is described [here] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-create-the-Mesh-data-files).
+
 * **Shock data file** including the informations about the discontinuities inside of the domain:
 
   * [sh00.dat] (https://github.com/andrealani/ShockFitting/wiki/Shock-data-file)
 
+  HOWTO create the [sh00.dat] (https://github.com/andrealani/ShockFitting/wiki/Shock-data-file) is described [here] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-create-the-Shock-data-file).
 
 * **Configuration file** setting the libraries and the parameters that are used inside the code:
 
