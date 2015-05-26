@@ -1,10 +1,23 @@
 In order to set up a testcase with `Shock Fitting`, you need:
 
-* [Mesh data files] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) containing the informations about the grid points and the mesh connectivity
+* **Mesh data files** containing the informations about the grid points and the mesh connectivity:
 
-* [Shock data file](https://github.com/andrealani/ShockFitting/wiki/Shock-data-file) including the informations about the discontinuities inside of the domain
+  * [na00.1.node] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) 
+  * [na00.1.poly] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) 
+  * [na00.1.ele] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) 
+  * [na00.1.edge] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) 
+  * [na00.1.neigh] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) 
 
-* [Configuration file](https://github.com/andrealani/ShockFitting/wiki/Configuration-file) setting the libraries and the parameters that are used inside the code
+* **Shock data file** including the informations about the discontinuities inside of the domain:
+
+  * [sh00.dat] (https://github.com/andrealani/ShockFitting/wiki/Shock-data-file)
+
+
+* **Configuration file** setting the libraries and the parameters that are used inside the code:
+
+  * [input.case] (https://github.com/andrealani/ShockFitting/wiki/Configuration-file)
+
+***
 
 During its execution, `Shock Fitting` calls the `COOLFluiD` platform. In order to allow that, you need to collect the `COOLFluiD` files:
 
