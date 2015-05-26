@@ -20,10 +20,10 @@ There are two ways to create the [mesh data files] (https://github.com/andrealan
    .StandardShockFitting.CFmesh2StartingTriangle.AdditionalInfo = Dimensional
    ```
 
-   The latter define the strings assembling the name of the `VariableTrasformerSF` object asked to make the variables transformation.
+   define the strings assembling the name of the VariableTrasformerSF object asked to make the variables transformation from the `COOLFluiD`format `Shock Fitting` format.
 
-   Up-to-date the `From` and the `To` options have `Prim` (primitive form) and `Param` (Roe parameter vector form) as possible values.
+  Up-to-date the `From` and the `To` options have `Prim` (Primitive form) and `Param` (Roe parameter vector form) as possible values.
 
-   The `GasModel` can be `Pg` (Perfect Gas) or `Cneq` (Chemical non-equilibrium) or `TCneq` (Thermo-chemical non-equilibrium).
+  The `GasModel` can be `Pg` (Perfect Gas) or `Cneq` (Chemical non-equilibrium) or `TCneq` (Thermo-chemical non-equilibrium).
 
-   The `AdditionalInfo` specifies the `COOLFluiD` variables format (`Dimensional` or `Adimensional`).
+  The `AdditionalInfo` specifies the `COOLFluiD` variables format (`Dimensional` or `Adimensional`).
