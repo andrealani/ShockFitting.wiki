@@ -1,5 +1,7 @@
 Up-to-date the [`Triangle Mesh Generator`](https://www.cs.cmu.edu/~quake/triangle.html) format is supported.
-The mesh informations are stored in five files, whose formats are described hereafter:
+The mesh informations are stored in five files, whose formats are described hereafter. 
+
+How to create the following mesh data files is explained [here] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-create-the-Mesh-data-files).
 
 * [*na00.1.node*](#node)
 
