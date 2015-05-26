@@ -12,6 +12,5 @@ The overall description of the unstructured shock-fitting algorithm can be found
 
 [HOWTO define a testcase] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase)
 
-[prova] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase/prova)
  
 [Manuals](https://github.com/andrealani/ShockFitting/wiki/Manuals)
