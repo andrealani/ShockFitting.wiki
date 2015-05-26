@@ -1,4 +1,4 @@
-If you have not already created the shock data file, you can generate it by using a `Tecplot` file.
+If you don't have the shock data file, you can generate it by using a `Tecplot` file.
 
 ***REMARK***: up-to-date the shock data file creation is implemented only for the *Circular Cylinder* instance.
 
@@ -14,7 +14,44 @@ You can follow these few steps:
 
        ![alt text](https://github.com/ShockFitting/trunk/pics/ShockPolyline.png "shock polyline")
 
-2. Add the following lines to the *input.case* file in order to specify to the `Shock Fitting` that there isn't the *sh00.dat* file and it must be generated during the `Shock Fitting` execution:
+2. Add the `ShockFileConverter` library to the Converter libraries inside the input.case file in order to specify to the Shock fitting that there isn't the shock data files and it must be generated during the execution. Moreover you must include the following lines:
+
+  ```
+  .StandardShockFitting.ShockFileConverter.InputFile = FILEPATH/file.dat
+  ```
+
+  specifies the name of the file storing the shock polyline
 
 
+  ```  
+  .StandardShockFitting.ShockFileConverter.nbDof = 6
+  ```
+
+  specifies the number of degrees of freedom
+
+  ```
+  .StandardShockFitting.ShockFileConverter.nbShocks = 1
+  ```
+
+  defines the number of discontinuities inside the domain
+
+  ```
+  .StandardShockFitting.ShockFileConverter.nbSpecPoints = 2
+  .StandardShockFitting.ShockFileConverter.TypeSpecPoints = OPY
+  ```
+  specifies the number of special points and their type
+  ```
+  .StandardShockFitting.ShockFileConverter.From = Prim
+  .StandardShockFitting.ShockFileConverter.To = Param
+  .StandardShockFitting.ShockFileConverter.GasModel = TCneq
+  .StandardShockFitting.ShockFileConverter.AdditionalInfo = Dimensional
+  ```
+
+  define the strings assembling the name of the VariableTrasformerSF object asked to make the variables transformation from the `COOLFluiD`format `Shock Fitting` format.
+
+  Up-to-date the From and the To options have Prim (primitive form) and Param (Roe parameter vector form) as possible values.
+
+  The GasModel can be Pg (Perfect Gas) or Cneq (Chemical non-equilibrium) or TCneq (Thermo-chemical non-equilibrium).
+
+  The AdditionalInfo specifies the COOLFluiD variables format (Dimensional or Adimensional).
 
