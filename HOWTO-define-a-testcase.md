@@ -1,10 +1,10 @@
-In order to set up a testcase with `Shock Fitting`, you need the [mesh data files] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) containing the informations about the grid points and the mesh connectivity, the [shock data file](https://github.com/andrealani/ShockFitting/wiki/Shock-data-file) including the informations about the discontinuities inside of the domain and the [configuration file](https://github.com/andrealani/ShockFitting/wiki/Configuration-file).
+In order to set up a testcase with `Shock Fitting`, you need:
 
-* [Mesh data files] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files)
+* [Mesh data files] (https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files) containing the informations about the grid points and the mesh connectivity
 
-* [Shock data file](https://github.com/andrealani/ShockFitting/wiki/Shock-data-file)
+* [Shock data file](https://github.com/andrealani/ShockFitting/wiki/Shock-data-file) including the informations about the discontinuities inside of the domain
 
-* [Configuration file](https://github.com/andrealani/ShockFitting/wiki/Configuration-file)
+* [Configuration file](https://github.com/andrealani/ShockFitting/wiki/Configuration-file) setting the libraries and the parameters that are used inside the code
 
 During its execution, `Shock Fitting` calls the `COOLFluiD` platform. In order to allow that, you need to collect the `COOLFluiD` files:
 
@@ -14,4 +14,4 @@ During its execution, `Shock Fitting` calls the `COOLFluiD` platform. In order t
 
 * Interactive file: is an optional file containing a few parameters (in the same format as in CFcase files) which can be modified on-the-fly by the end-users while the simulation is running.
 
-The in-depth description of the `COOLFluiD` files can be found [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase).
+A deeper description of the `COOLFluiD` files can be found [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase).
