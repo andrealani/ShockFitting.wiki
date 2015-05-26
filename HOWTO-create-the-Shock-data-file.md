@@ -1,4 +1,4 @@
-If you don't have the shock data file, you can generate it by using a `Tecplot` file.
+If you don't have the [shock data file] (https://github.com/andrealani/ShockFitting/wiki/Shock-data-file), you can generate it by using a `Tecplot` file.
 
 ***REMARK***: up-to-date the shock data file creation is implemented only for the *Circular Cylinder* instance.
 
@@ -54,4 +54,3 @@ You can follow these few steps:
   The `GasModel` can be `Pg` (Perfect Gas) or `Cneq` (Chemical non-equilibrium) or `TCneq` (Thermo-chemical non-equilibrium).
 
   The `AdditionalInfo` specifies the `COOLFluiD` variables format (`Dimensional` or `Adimensional`).
-
