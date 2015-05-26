@@ -1,4 +1,4 @@
-The *shock* data file named as *sh00.dat* contains informations on the discontinuities appearing inside the domain. The file format is the following:
+The *sh00.dat* file contains informations on the discontinuities appearing inside the domain. The file format is the following:
 
 `<nb of discontinuities>`
 
