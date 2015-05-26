@@ -4,8 +4,8 @@
 
 [HOWTO] (https://github.com/andrealani/ShockFitting/wiki/HOWTO)
 
-[Mesh files](https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files)
+[Mesh files Format](https://github.com/andrealani/ShockFitting/wiki/Mesh-data-files)
 
-[Shock file] (https://github.com/andrealani/ShockFitting/wiki/Shock-data-file)
+[Shock file Format] (https://github.com/andrealani/ShockFitting/wiki/Shock-data-file)
 
-[Configuration file](https://github.com/andrealani/ShockFitting/wiki/Configuration-file)
+[Configuration file Format](https://github.com/andrealani/ShockFitting/wiki/Configuration-file)
