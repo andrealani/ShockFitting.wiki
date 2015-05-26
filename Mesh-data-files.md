@@ -1,4 +1,4 @@
-Up-to-date the [Triangle Mesh Generator](https://www.cs.cmu.edu/~quake/triangle.html) format is supported.
+Up-to-date the [`Triangle Mesh Generator`](https://www.cs.cmu.edu/~quake/triangle.html) format is supported.
 The mesh informations are stored in five files, whose formats are described hereafter:
 
 * [*na00.1.node*](#node)
