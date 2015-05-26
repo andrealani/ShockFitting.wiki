@@ -4,13 +4,15 @@ The *shock* data file named as *sh00.dat* contains informations on the discontin
 
 then, for each discontinuity:
 
-`<nb of points>` `<type of discontinuity ("S" or "D")>`
+ `<nb of points>` `<type of discontinuity ("S" or "D")>`
 
-`<x>` `<y>` `<downstream state (<nb of eqs> entries)>` `<upstream state (<nb of eqs> entries)>`
+   and following, for each point:
 
-`...` (<nb of points> entry lines)
+   `<x>` `<y>` `<downstream state (<nb of eqs> entries)>` `<upstream state (<nb of eqs> entries)>`
 
-at the end of the file the special points are listed. Special points representing the crossing points between two or more discontinuities or between a discontinuity and a domain boundary.
+   `...`
+
+At the end of the file the special points are listed. Special points representing the crossing points between two or more discontinuities or between a discontinuity and a domain boundary.
 
 `<nb of special points>`
 
