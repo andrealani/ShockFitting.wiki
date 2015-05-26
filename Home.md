@@ -1,6 +1,6 @@
 Welcome to the ShockFitting wiki!
 
-ShockFitting is a modular shock-fitting algorithm that can be coupled to arbitrary unstructured CFD codes. It is composed of several libraries dynamically linked. Their setting is handled by the user through a configuration file.
+`Shock Fitting` is a modular shock-fitting algorithm that can be coupled to arbitrary unstructured CFD codes. It is composed of several libraries dynamically linked. Their setting is handled by the user through a configuration file.
 
 The code implements a Fortran software code of *Paciorri* and *Bonfiglioli* in an object-oriented environment.
 
