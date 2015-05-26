@@ -1,4 +1,5 @@
 [Home] (https://github.com/andrealani/ShockFitting/wiki)
 
-[HOWTO] (https://github.com/andrealani/ShockFitting/wiki/HOWTO)
+[Installation instructions] (https://github.com/andrealani/ShockFitting/wiki/Installation-instructions)
 
+[HOWTO] (https://github.com/andrealani/ShockFitting/wiki/HOWTO)
