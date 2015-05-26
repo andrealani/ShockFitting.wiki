@@ -1,0 +1,1 @@
+[*input.case* Configuration file] (https://github.com/andrealani/ShockFitting/blob/master/docs/Manuals/InputConfigurationFile.pdf)
