@@ -1,8 +1,10 @@
 The *sh00.dat* file contains informations on the discontinuities appearing inside the domain.
 
+***
 How to create the shock data file is explained [here] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-create-the-Shock-data-file).
+***
 
-The file format is the following:
+The **shock data file format** is the following:
 
 `<nb of discontinuities>`
 
