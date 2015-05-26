@@ -15,6 +15,8 @@ How to create the mesh data files is explained [here] (https://github.com/andrea
 
     Blank lines and comments prefixed by `'#'` may be placed anywhere, `node ID` must be numbered consecutively, starting from one.
 
+***
+
 *  [*na00.1.poly*](#poly)
 
     `<nb of vertices>` `<dimension (must be 2)>` `<nb of eqs>` `<nb of boundary markers (0 or 1)>`
@@ -33,6 +35,9 @@ How to create the mesh data files is explained [here] (https://github.com/andrea
 
     Blank lines and comments prefixed by `'#'` may be placed anywhere. `<segment ID>` must be numbered consecutively, starting from one.
 
+***
+
+
 *  [*na00.1.ele*](#ele)
 
     `<nb of triangles>` `<nodes per triangle (must be 3)>` `0`
@@ -47,6 +52,9 @@ How to create the mesh data files is explained [here] (https://github.com/andrea
 
     The first three nodes are the corner vertices, and are listed in counterclockwise order around each triangle. (The remaining nodes, if any, depend on the type of finite element used.)
 
+***
+
+
 *  [*na00.1.edge*](#edge)
 
     `<nb of edges>` `1`
@@ -58,6 +66,9 @@ How to create the mesh data files is explained [here] (https://github.com/andrea
     `...`
 
     Blank lines and comments prefixed by `'#'` may be placed anywhere. `<edge ID>` are numbered consecutively, starting from one. Endpoints are `<node ID>` into the corresponding [*.node*](#node) file.
+
+***
+
 
 *  [*na00.1.neigh*](#neigh)
 
