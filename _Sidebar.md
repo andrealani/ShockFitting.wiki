@@ -1,1 +1,0 @@
-[Mesh data files] (https://github.com/andrealani/ShockFitting/wiki/HOWTO-define-a-testcase/Mesh-data-files)
