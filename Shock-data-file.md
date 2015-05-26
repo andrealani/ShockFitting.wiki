@@ -8,7 +8,7 @@ then, for each discontinuity:
 
 `<x>` `<y>` `<downstream state (<nb of eqs> entries)>` `<upstream state (<nb of eqs> entries)>`
 
-`... (<nb of points> entry lines)`
+`...` (<nb of points> entry lines)
 
 at the end of the file the special points are listed. Special points representing the crossing points between two or more discontinuities or between a discontinuity and a domain boundary.
 
