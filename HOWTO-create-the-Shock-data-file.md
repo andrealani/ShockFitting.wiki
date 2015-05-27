@@ -12,7 +12,7 @@ You can follow these few steps:
 
   1.3. Extract a polyline that outlines the shock in a file *.dat* (`Data/Extract/Points From Polyline`)
 
-       ![alt text](https://github.com/ShockFitting/trunk/pics/ShockPolyline.png "shock polyline")
+![alt text](https://github.com/andrealani/ShockFitting/blob/master/pics/ShockPolyline.png "Logo Title Text 1")
 
 2. Add the `ShockFileConverter` library to the Converter libraries inside the input.case file in order to specify to the Shock fitting that there isn't the shock data files and it must be generated during the execution. Moreover you must include the following lines:
 
