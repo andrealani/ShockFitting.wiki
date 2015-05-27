@@ -38,7 +38,7 @@ run the created executable file with:
 
 ***REMARK***: all the files needed to run the simulation must be located in the executing directory (`build/src/TestStandardSF`).
 
-In order o see which tests have been set up, look inside the folder:
+In order to see which tests have been set up, look inside the folder:
 
 `src/TestStandardSF`
 
