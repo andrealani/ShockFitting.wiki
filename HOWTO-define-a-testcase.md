@@ -18,7 +18,7 @@ In order to set up a testcase with `Shock Fitting`, you need:
 
 * **Configuration file** setting the libraries and the parameters that are used inside the code:
 
-  * [input.case] (https://github.com/andrealani/ShockFitting/wiki/Configuration-file)
+  * [case] (https://github.com/andrealani/ShockFitting/wiki/Configuration-file) file
 
 ***
 
