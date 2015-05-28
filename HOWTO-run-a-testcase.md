@@ -7,40 +7,43 @@ Before running the `Shock Fitting` be sure that you have collected all the files
   * na00.1.edge
   * na00.1.neigh
 
+***REMARK***: if you are starting from a `COOLFluiD`solution, you do not need them since there are generated during the `Shock Fitting`execution.
+
   ***
 * [Shock data file] (https://github.com/andrealani/ShockFitting/wiki/Shock-data-file):
   * sh00.dat
+
+***REMARK***: if you are starting from a `COOLFluiD`solution, you do not need them since there are generated during the `Shock Fitting`execution.
   
   ***
 * [Configuration file] (https://github.com/andrealani/ShockFitting/wiki/Configuration-file):
-  * input.case
+  * **case** file
+
+***REMARK***: if you are starting from a `COOLFluiD`solution, remember to specify it side the *input.case*.
 
   ***
 4. [COOLFluiD files] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase):
-  * CFcase file
+  * **CFcase** file
   * Interactive file (optional)
-  * CFmesh file
+  * **CFmesh** file
 
 ***
-Once all the required files are collected, enter in: 
 
-`cd build/src/TestStandardSF`
+Before running a testcase from a generic TESTDIR folder, you can create soft links to the `Shock Fitting` executable file:
 
-compile the test through the command:
+`cd TESTDIR`
 
-`make -jNPROC`
+`ln -sf BUILD_PATH/build/src/TestStandardSF/TestStandardSF .`
 
-where `NPROC` is the number of the processors you want to use
+where `BUILD_PATH` is the path of the `build` directory.
 
-run the created executable file with:
+***REMARK***: a soft link must be created also to the `COOLFluiD` executable file, as explained [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run-a-testcase).
 
-`./TestStandardSF`
+In order to run a testcase named file.CFcase, located in `TESTPATH`, you must do:
 
-***REMARK***: all the files needed to run the simulation must be located in the executing directory (`build/src/TestStandardSF`).
+`./TestStandardSF TESTPATH/file.CFcase`
 
-In order to see which tests have been set up, look inside the folder:
+Note: you do not need to specify the `TESTPATH` if the case file is in the current directory, for example:
 
-`src/TestStandardSF`
+`./TestStandardSF file.CFcase`
 
-In order to run a chosen test folder, look at the `src/TestStandardSF/testStandardSF.cxx`
-file.
