@@ -29,7 +29,7 @@ Before running the `Shock Fitting` be sure that you have collected all the files
 
 ***
 
-Before running a testcase from a generic TESTDIR folder, you can create soft links to the `Shock Fitting` executable file:
+Before running a testcase from a generic `TESTDIR` folder, you must create a soft link to the `Shock Fitting` executable file:
 
 `cd TESTDIR`
 
@@ -39,7 +39,7 @@ where `BUILD_PATH` is the path of the `build` directory.
 
 ***REMARK***: a soft link must be created also to the `COOLFluiD` executable file, as explained [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run-a-testcase).
 
-In order to run a testcase named file.CFcase, located in `TESTPATH`, you must do:
+In order to run a testcase named **file.CFcase**, located in `TESTPATH`, you must do:
 
 `./TestStandardSF TESTPATH/file.CFcase`
 
