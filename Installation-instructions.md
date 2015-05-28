@@ -30,7 +30,14 @@ The libraries can now be compiled with:
 
 `make install`
 
-Upon successful completion, you will find all shared libraries and include files (from the Framework only) respectively inside
+Upon successful completion, you will find all shared libraries and include files (from the Framework only) respectively inside:
   
 `INSTALLDIR/lib`
+
 `INSTALLDIR/include/couplingtools/Framework`
+
+When the compilation is finished, the executable TestStandarSF is created inside:
+
+`BUILD_PATH/build/src/TestStandardSF`
+
+where `BUILD_PATH` is the path of the build directory.
