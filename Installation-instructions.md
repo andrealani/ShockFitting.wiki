@@ -1,3 +1,7 @@
+Download the SF source code with:
+
+`svn co https://github.com/andrealani/ShockFitting  ShockFitting`
+
 Before starting the configuration and compilation of SF you must install in your system:
 
   * `cmake` (version > 2.8)
