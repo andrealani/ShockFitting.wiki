@@ -24,7 +24,7 @@ where:
 
 `INSTALLDIR` : directory where CouplingTools libraries will be installed
 
-***REMARK***: if you are VKI-user be sure of having tape `module load cf2-2014.11/cf2-2014.11/openmpi-optim` before configuring the `Shock Fitting`.
+***REMARK***: if you are VKI-user be sure of having tape `module load cf2-2014.11/openmpi-optim` before configuring the `Shock Fitting`.
 
 The libraries can now be compiled with:
 
