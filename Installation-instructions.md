@@ -6,7 +6,7 @@ Before starting the configuration and compilation of SF you must install in your
 
      https://github.com/andrealani/COOLFluiD/wiki/HOWTO
 
-Once the previous components are installed in your system, to get started, create a directory "build" inside your CouplingTools home, then move into it:
+Once the previous components are installed in your system, to get started, create a directory "build" inside your SF home, then move into it:
 
 `mkdir build`
 
@@ -22,7 +22,7 @@ where:
 
 `MPIDIR`     : directory of existing MPI installation
 
-`INSTALLDIR` : directory where CouplingTools libraries will be installed
+`INSTALLDIR` : directory where SF libraries will be installed
 
 ***REMARK***: if you are VKI-user be sure of having tape `module load cf2-2014.11/openmpi-optim` before configuring the `Shock Fitting`.
 
