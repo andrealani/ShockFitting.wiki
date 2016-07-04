@@ -1,6 +1,6 @@
 Download the SF source code with:
 
-`svn co https://github.com/andrealani/ShockFitting  ShockFitting`
+`svn co https://github.com/andrealani/ShockFitting/trunk  ShockFitting`
 
 Before starting the configuration and compilation of SF you must install in your system:
 
