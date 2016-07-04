@@ -10,7 +10,7 @@ Before starting the configuration and compilation of SF you must install in your
 
      https://github.com/andrealani/COOLFluiD/wiki/HOWTO
 
-Once the previous components are installed in your system, to get started, create a directory "build" inside your SF home, then move into it:
+Once the previous components are installed in your system, to get started, create a directory "build" inside your ShockFitting home, then move into it:
 
 `mkdir build`
 
@@ -26,7 +26,7 @@ where:
 
 `MPIDIR`     : directory of existing MPI installation
 
-`INSTALLDIR` : directory where SF libraries will be installed
+`INSTALLDIR` : directory where ShockFitting libraries will be installed
 
 ***REMARK***: if you are VKI-user be sure of having tape `module load cf2-2014.11/openmpi-optim` before configuring the `Shock Fitting`.
 
@@ -38,7 +38,7 @@ Upon successful completion, you will find all shared libraries and include files
   
 `INSTALLDIR/lib`
 
-`INSTALLDIR/include/couplingtools/Framework`
+`INSTALLDIR/include/ShockFitting/Framework`
 
 When the compilation is finished, the executable TestStandarSF is created inside:
 
